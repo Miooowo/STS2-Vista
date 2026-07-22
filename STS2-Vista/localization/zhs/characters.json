@@ -1,0 +1,21 @@
+{
+  "STS2_VISTA_CHARACTER_STS2_VISTA.title": "平行宇宙的商人",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.titleObject": "平行宇宙的商人",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.description": "在任何平行宇宙穿越的神秘商人。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.pronounSubject": "TA",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.pronounObject": "TA",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.pronounPossessive": "TA的",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.possessiveAdjective": "TA的",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.cardsModifierTitle": "商人卡牌",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.cardsModifierDescription": "商人卡牌会出现在奖励和商店中。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.aromaPrinciple": "……",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.banter.alive.endTurnPing": "……",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.banter.dead.endTurnPing": "……",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.defeatMessage": "被击败了。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.eventDeathPrevention": "还没结束。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.flavor": "她只是来做生意的，来处与去处都无从知晓。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.goldMonologue": "金币会告诉你答案。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.selectMessage": "这笔交易，可以开始了。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.unlockText": "使用 {Prerequisite} 进行一局游戏以解锁该角色。",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.victoryMessage": "胜利。"
+}

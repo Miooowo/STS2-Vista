@@ -1,0 +1,21 @@
+{
+  "STS2_VISTA_CHARACTER_STS2_VISTA.title": "Parallel Merchant",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.titleObject": "Parallel Merchant",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.description": "A mysterious merchant traveling across parallel universes.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.pronounSubject": "they",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.pronounObject": "them",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.pronounPossessive": "their",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.possessiveAdjective": "their",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.cardsModifierTitle": "Merchant Cards",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.cardsModifierDescription": "Merchant cards can appear in rewards and shops.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.aromaPrinciple": "...",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.banter.alive.endTurnPing": "...",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.banter.dead.endTurnPing": "...",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.defeatMessage": "Defeated.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.eventDeathPrevention": "Not yet.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.flavor": "She only wants to do business, from places unknown.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.goldMonologue": "Gold always answers.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.selectMessage": "Let's make a deal.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.unlockText": "Play as {Prerequisite} to unlock this character.",
+  "STS2_VISTA_CHARACTER_STS2_VISTA.victoryMessage": "Victory."
+}

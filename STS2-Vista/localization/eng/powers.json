@@ -1,0 +1,10 @@
+{
+  "STS2_VISTA_POWER_STS2_VISTA_FUTURE_SELL_POWER.title": "Sell Future",
+  "STS2_VISTA_POWER_STS2_VISTA_FUTURE_SELL_POWER.description": "Damage you take is delayed by 2 turns and resolved at {Amount}%.",
+  "STS2_VISTA_POWER_STS2_VISTA_MADNESS_POWER.title": "Madness",
+  "STS2_VISTA_POWER_STS2_VISTA_MADNESS_POWER.description": "Cards you play transform at random. Lose 1 stack at end of turn.",
+  "STS2_VISTA_POWER_STS2_VISTA_BREAKDOWN_POWER.title": "Breakdown",
+  "STS2_VISTA_POWER_STS2_VISTA_BREAKDOWN_POWER.description": "You deal and receive 50% more damage.",
+  "STS2_VISTA_POWER_STS2_VISTA_SQRT_RESISTANCE_POWER.title": "Otherworld Resistance",
+  "STS2_VISTA_POWER_STS2_VISTA_SQRT_RESISTANCE_POWER.description": "Damage you take becomes square-rooted, then multiplied by {Amount}."
+}

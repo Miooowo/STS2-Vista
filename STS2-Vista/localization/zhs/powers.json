@@ -1,0 +1,10 @@
+{
+  "STS2_VISTA_POWER_STS2_VISTA_FUTURE_SELL_POWER.title": "售出未来",
+  "STS2_VISTA_POWER_STS2_VISTA_FUTURE_SELL_POWER.description": "你受到的伤害会延迟2回合后结算，结算比例为{Amount}%。",
+  "STS2_VISTA_POWER_STS2_VISTA_MADNESS_POWER.title": "精神错乱",
+  "STS2_VISTA_POWER_STS2_VISTA_MADNESS_POWER.description": "你打出的牌会随机变化。回合结束时减少1层。",
+  "STS2_VISTA_POWER_STS2_VISTA_BREAKDOWN_POWER.title": "精神崩溃",
+  "STS2_VISTA_POWER_STS2_VISTA_BREAKDOWN_POWER.description": "你造成与受到的伤害提高50%。",
+  "STS2_VISTA_POWER_STS2_VISTA_SQRT_RESISTANCE_POWER.title": "异世界抵抗",
+  "STS2_VISTA_POWER_STS2_VISTA_SQRT_RESISTANCE_POWER.description": "你受到的伤害改为其平方根后乘以{Amount}。"
+}
